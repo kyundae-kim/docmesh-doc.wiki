@@ -1,5 +1,14 @@
 # DocMesh Document Service
 
+## Current v0.4.0 contract
+
+현재 source contract를 기준으로 모든 외부 표면을 ID로 추적하려면 다음 두 페이지를 사용한다.
+
+- [[API-Reference-v0.4.0]] — HTTP, framework health/auth/docs, public schema, hosting entrypoint, 오류, OpenAPI/runtime 차이와 `API -> 요구사항 -> 구현 -> 테스트 -> 예시` 행렬
+- [[Examples-v0.4.0]] — 모든 `API-*` ID에 대응하는 실행 가능한 curl/Python/ASGI 예시와 역추적 행렬
+
+`API-Reference-v0.2.0.md`, `API-Reference-v0.3.0.md`, `Examples-v0.2.0.md`, `Examples-v0.3.0.md`는 historical release snapshot으로 보존한다.
+
 DocMesh Document Service는 문서 본문과 metadata를 일관된 HTTP API로 관리하는 FastAPI 서비스입니다. 문서 본문은 DMS SDK가 구성한 MinIO object store에 저장하고, 문서 ID·원본 파일명·작성자·checksum·상태·사용자 metadata는 PostgreSQL metadata store에서 관리합니다.
 
 ## 주요 기능
